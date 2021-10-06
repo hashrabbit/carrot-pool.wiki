@@ -26,9 +26,9 @@
 - [X] **Asicboost Support** | `version-rolling` `.multi_version` stratum mining method
 - [X] **GetBlockTemplate** | standard mining protocol template
 - [X] **GetMiningCandidate** | improves response time & handles huge volumes of txns
-- [ ] **IP Moderation** | auto ban IPs submitting invalid shares
+- [X] **IP Moderation** | auto ban IPs submitting invalid shares
 - [X] **Miner ID** | allows miners to build up a reputation over time
-- [ ] **Share Limiter** | variable difficulty to optimize worker rigs
+- [X] **Share Limiter** | variable difficulty to optimize worker rigs
 
 ## 📌 Server Requirements
 

@@ -1,4 +1,5 @@
-**[HOME](https://github.com/hashrabbit/carrot-pool/wiki/Home) | [INSTALL](https://github.com/hashrabbit/carrot-pool/wiki/Carrot-Pool-Install) | [API](https://github.com/hashrabbit/carrot-pool/wiki/API) | [POOL CONFIG](https://github.com/hashrabbit/carrot-pool/wiki/Pool-Config) | [SERVER CONFIG](https://github.com/hashrabbit/carrot-pool/wiki/Server-Config) | [STRATUM](https://github.com/hashrabbit/# carrot-pool/wiki/Stratum)**
+**[HOME](https://github.com/hashrabbit/carrot-pool/wiki/Home) | [INSTALL](https://github.com/hashrabbit/carrot-pool/wiki/Carrot-Pool-Install) | [API](https://github.com/hashrabbit/carrot-pool/wiki/API) | [POOL CONFIG](https://github.com/hashrabbit/carrot-pool/wiki/Pool-Config) | [SERVER CONFIG](https://github.com/hashrabbit/carrot-pool/wiki/Server-Config) | [STRATUM](https://github.com/hashrabbit/carrot-pool/wiki/Stratum)**
+
 
 ---
 
